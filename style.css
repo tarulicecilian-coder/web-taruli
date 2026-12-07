@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+header h1 {
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+nav {
+  background-color: #0f172a;
+  text-align: center;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  margin: 0 12px;
+  padding-bottom: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+  border-bottom: 2px solid #38bdf8;
+}
+
+.hero {
+  background-color: #e0f2fe;
+  background-image: radial-gradient(#bae6fd 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+  text-align: center;
+  padding: 55px 20px;
+  border-bottom: 2px solid #bae6fd;
+}
+
+.hero h2 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.tombol {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 26px;
+  margin-top: 20px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.tombol:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.materi {
+  background-color: white;
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.materi h2 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+.materi h3 {
+  color: #334155;
+  margin-bottom: 10px;
+}
+
+.materi ul {
+  padding-left: 25px;
+}
+
+.materi li {
+  margin-bottom: 8px;
+}
+
+.kartu-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.kartu {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-top: 5px solid #2563eb;
+  padding: 20px;
+  flex: 1 1 220px;
+  border-radius: 8px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kartu:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.12);
+  background-color: #eff6ff;
+}
+
+.kartu img {
+  width: 100%;
+  max-width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid #2563eb;
+}
+
+.kartu h3 {
+  color: #1e3a8a;
+  margin-top: 10px;
+}
+
+footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
